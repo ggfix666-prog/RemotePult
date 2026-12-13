@@ -110,6 +110,7 @@ fun PultScreen() {
         }
     }
 }
+
 // Заголовок секции (СИСТЕМА, КАМЕРА и т.д.)
 @Composable
 fun SectionTitle(title: String) {
