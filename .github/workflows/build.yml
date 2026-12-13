@@ -13,6 +13,13 @@ jobs:
     - name: Checkout code
       uses: actions/checkout@v4
 
+    - name: List files for debugging
+      run: |
+        echo "=== Текущая директория ==="
+        pwd
+        echo "=== Все файлы в репозитории ==="
+        find . -maxdepth 4 -not -path '*/.*'
+
     - name: Set up JDK 17
       uses: actions/setup-java@v4
       with:
